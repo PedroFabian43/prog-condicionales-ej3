@@ -3,8 +3,8 @@ import java.util.Scanner;
 public class Validacion {
     public static void main(String[] args){
 
-        final String MSG_VOCAL= "\ses una vocal";
-        final String MSG_CONSONANTE= "\ses una consonante";
+        final String MSG_VOCAL= "Es una vocal";
+        final String MSG_CONSONANTE= "Es una consonante";
         final String MSG_RESTO= "\sno es válido";
 
         final String PETICION_LETRA = "Dime un carácter: ";
