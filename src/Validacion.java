@@ -5,9 +5,9 @@ public class Validacion {
 
         final String MSG_VOCAL= "Es una vocal";
         final String MSG_CONSONANTE= "Es una consonante";
-        final String MSG_RESTO= "\sno es válido";
+        final String MSG_RESTO= "\sno es un caracter valido";
 
-        final String PETICION_LETRA = "Dime un carácter: ";
+        final String PETICION_LETRA = "Dime un caracter: ";
 
         final char VOCAL_A = 'a';
         final char VOCAL_E = 'e';
